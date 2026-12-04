@@ -10,6 +10,11 @@ I'm currently studying for an MSc in Computer Networks & Telecommunications at I
 
 🟢 **Open to work** — full-time, part-time or remote roles in backend, frontend or full stack development. [Let's talk](#get-in-touch).
 
+📄 **Download my resume:**
+
+[![Backend Resume](https://img.shields.io/badge/Resume-Backend%20%28PDF%29-2E7D32?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/amirhosseinf79/amirhosseinf79/raw/main/Amirhossein-Farrokhmehr-Backend-en.pdf)
+[![Frontend Resume](https://img.shields.io/badge/Resume-Frontend%20%28PDF%29-1565C0?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/amirhosseinf79/amirhosseinf79/raw/main/Amirhossein-Farrokhmehr-Frontend-en.pdf)
+
 ## Tech stack
 
 **Backend:** Python · Django / DRF · Go / Fiber · GORM · REST · OpenAPI · WebSocket
