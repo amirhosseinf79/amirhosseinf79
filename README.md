@@ -2,6 +2,10 @@
 
 **Full Stack Developer** · Python / Django · Go · React / Next.js — Tehran, Iran
 
+[![Website](https://img.shields.io/badge/Website-farrokhmehr.dev-F2B65E?style=for-the-badge&logo=googlechrome&logoColor=black)](https://farrokhmehr.dev)
+
+🌐 **[farrokhmehr.dev](https://farrokhmehr.dev)**: my website, with case studies, live projects and my resume in English and Persian.
+
 I build backend services, APIs and the web interfaces on top of them. Over the past 5+ years I've shipped
 booking-channel integrations, e-commerce and trading platforms, real-time dashboards and multilingual (RTL / LTR) web apps.
 I care about clear architecture, typed contracts between frontend and backend, and code that is easy to change.
@@ -46,5 +50,6 @@ Most of my professional work is in private repositories. Some highlights:
 
 ## Get in touch
 
+[![Website](https://img.shields.io/badge/Website-farrokhmehr.dev-F2B65E?logo=googlechrome&logoColor=black)](https://farrokhmehr.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-amirhosseinf79-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amirhosseinf79/)
 [![Email](https://img.shields.io/badge/Email-amirhosseinfarrokhmehr1379%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:amirhosseinfarrokhmehr1379@gmail.com)
